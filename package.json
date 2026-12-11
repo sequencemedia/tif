@@ -19,7 +19,7 @@
     "start": "DEBUG=@sequencemedia/tif* node ."
   },
   "dependencies": {
-    "chokidar": "^6.0.0",
+    "chokidar": "^6.0.1",
     "debug": "^4.4.3",
     "mongoose": "^9.13.4",
     "nconf": "^0.13.0"
