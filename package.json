@@ -21,13 +21,13 @@
   "dependencies": {
     "chokidar": "^6.0.1",
     "debug": "^4.4.3",
-    "mongoose": "^9.13.7",
+    "mongoose": "^9.14.2",
     "nconf": "^0.13.0"
   },
   "devDependencies": {
     "@babel/core": "7.29.7",
     "@babel/preset-env": "7.29.7",
-    "@sequencemedia/eslint-config-standard": "0.4.19",
+    "@sequencemedia/eslint-config-standard": "0.4.20",
     "eslint": "10.17.0",
     "globals": "^17.15.1"
   },
